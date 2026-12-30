@@ -39,3 +39,4 @@ Add these inside `<head>`, using your real address:
 - [ ] Email, phone and LinkedIn links work
 - [ ] Portrait is not stretched
 - [ ] Chrome, Safari or Firefox, and a real phone
+Portfolio deployment refresh.
